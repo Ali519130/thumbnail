@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  padding: 12px;
+}
+
+.card {
+  display: flex;
+  width: 100%;
+  max-width: 1360px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.thumbnail {
+  position: relative;
+  width: 520px;
+  height: 292px;
+  flex-shrink: 0;
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #eeeeee;
+  color: #555555;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 2px;
+  line-height: 1;
+}
+
+.time {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  background: rgba(0, 0, 0, 0.88);
+  color: #fff;
+  font-size: 12px;
+  padding: 3px 6px;
+  border-radius: 2px;
+  line-height: 1;
+}
+
+.content {
+  padding: 10px 14px;
+  flex: 1;
+  color: #0f0f0f;
+}
+
+.title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.title span {
+  font-weight: 700;
+}
+
+.meta {
+  margin: 6px 0 14px;
+  font-size: 14px;
+  color: #606060;
+}
+
+.channel-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.channel-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6cc6ff, #0a7bdc);
+  color: white;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.channel-name {
+  margin: 0;
+  font-size: 14px;
+  color: #606060;
+  font-weight: 400;
+}
+
+.description {
+  margin: 0;
+  font-size: 14px;
+  color: #606060;
+  line-height: 1.4;
+}
